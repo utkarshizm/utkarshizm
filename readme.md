@@ -4,7 +4,7 @@
 
 <div align="center">
 
-### AI & Data Scientist — A1A Pizzeria R&D Lab
+### AI & Data Scientist — A1A R&D Lab
 
 **COOK STATUS: ACTIVE**
 
@@ -393,6 +393,6 @@ MARKET INTELLIGENCE
 
 <br><br>
 
-*A1A PIZZERIA // UTKARSH PANDEY // SAY MY NAME*
+*LOS POLLOS // UTKARSH PANDEY // SAY MY NAME*
 
 </div>
