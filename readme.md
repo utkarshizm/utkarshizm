@@ -352,47 +352,6 @@ MARKET INTELLIGENCE
 
 
 
-# 🛩️ THE FLIGHT PATH // CONTRIBUTION SNAKE
-
-Powered flight, always tracking. This snake eats through my GitHub contribution graph in real time.
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/utkarshizm/utkarshizm/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" width="100%">
-
-</div>
-
-> **Note:** the animation above goes live once the snake workflow below is added to a repo named exactly `utkarshizm` (your profile repo). Create `.github/workflows/snake.yml` there with:
-> ```yaml
-> name: generate snake animation
-> on:
->   schedule:
->     - cron: "0 */6 * * *"
->   workflow_dispatch: {}
->   push:
->     branches: [ main ]
-> jobs:
->   generate:
->     runs-on: ubuntu-latest
->     steps:
->       - uses: Platane/snk@v3
->         id: snake-gif
->         with:
->           github_user_name: ${{ github.repository_owner }}
->           outputs: |
->             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
->             dist/github-contribution-grid-snake.svg
->       - uses: crazy-max/ghaction-github-pages@v4
->         with:
->           target_branch: output
->           build_dir: dist
->         env:
->           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-> ```
-> Push it once, let the Action run, and the flight path starts tracking.
-
----
-
 # 📜 STARK INDUSTRIES ARCHIVES // CERTIFICATIONS
 
 * 🧠 **Google AI Professional Certificate** — Google · Coursera
