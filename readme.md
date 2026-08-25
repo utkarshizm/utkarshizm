@@ -1,36 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,50:1B998B,100:FFD700&height=200&section=header&text=UTKARSH%20PANDEY&fontSize=48&fontColor=FFD700&fontAlignY=38&desc=AI%20%26%20Data%20Scientist%20%E2%80%94%20A1A%20Pizzeria%20R%26D%20Lab&descAlignY=58&descSize=16&animation=fadeIn" width="100%">
-
-<img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=19&duration=4000&pause=1000&color=39FF14&center=true&vCenter=true&width=850&height=50&lines=I+AM+THE+ONE+WHO+CODES;AI+%26+DATA+SCIENTIST;DATA+%7C+AI+%7C+GENAI+%7C+ENGINEERING;I+DID+IT+FOR+ME.+I+WAS+GOOD+AT+IT;SAY+MY+NAME." />
-
-<br>
-
-<img src="https://img.shields.io/badge/COOK_STATUS-ACTIVE-0B0B0B?style=for-the-badge&labelColor=0B0B0B&color=39FF14">
-
-<br><br>
-
-<a href="https://utkarshizm.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0B0B0B?style=for-the-badge&logo=vercel&logoColor=FFD700">
-</a>
-
-<a href="https://www.linkedin.com/in/pandeyutkarrsh/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF">
-</a>
-
-<a href="mailto:pandeyutkarsh060@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=FFD700">
-</a>
-
-<a href="https://github.com/utkarshizm">
-<img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=FFFFFF">
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=utkarshizm&label=LAB%20VISITORS&color=FFD700&style=for-the-badge&labelColor=0B0B0B" alt="visitor count">
+<img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=32&duration=3500&pause=1200&color=39FF14&center=true&vCenter=true&width=650&height=60&lines=UTKARSH+PANDEY;THE+DATA+COOK;A1A+PIZZERIA+R%26D+LAB" alt="Utkarsh Pandey" />
 
 </div>
+
+### AI & Data Scientist — A1A Pizzeria R&D Lab
+
+**COOK STATUS: ACTIVE**
+
+*"I am the one who codes."*
+
+[Portfolio](https://utkarshizm.github.io/Portfolio/) • [LinkedIn](https://www.linkedin.com/in/pandeyutkarrsh/) • [Email](mailto:pandeyutkarsh060@gmail.com) • [GitHub](https://github.com/utkarshizm)
 
 ---
 
@@ -82,34 +62,17 @@ JSS Academy of Technical Education, Noida · 2023 – 2027
 
 # ⚗️ THE LAB EQUIPMENT // SKILLS
 
-## `HEISENBERG'S METHOD` — AI & MACHINE LEARNING
+**`HEISENBERG'S METHOD` — AI & MACHINE LEARNING**
+Python · Scikit-Learn · Pandas · NumPy
 
-![Python](https://img.shields.io/badge/Python-0B0B0B?style=flat-square&logo=python&logoColor=39FF14)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-0B0B0B?style=flat-square&logo=scikitlearn&logoColor=39FF14)
-![Pandas](https://img.shields.io/badge/Pandas-0B0B0B?style=flat-square&logo=pandas&logoColor=FFFFFF)
-![NumPy](https://img.shields.io/badge/NumPy-0B0B0B?style=flat-square&logo=numpy&logoColor=FFFFFF)
+**`BLUE SKY` — GENERATIVE AI**
+LangChain · OpenAI API · Google Gemini · Azure AI
 
-## `BLUE SKY` — GENERATIVE AI
+**`THE SUPERLAB` — DATA ENGINEERING**
+PySpark · Databricks · Delta Lake · SQL · Azure
 
-![LangChain](https://img.shields.io/badge/LangChain-0B0B0B?style=flat-square&logo=langchain&logoColor=FFFFFF)
-![OpenAI](https://img.shields.io/badge/OpenAI_API-0B0B0B?style=flat-square&logo=openai&logoColor=FFFFFF)
-![Gemini](https://img.shields.io/badge/Google_Gemini-0B0B0B?style=flat-square&logo=googlegemini&logoColor=39FF14)
-![Azure AI](https://img.shields.io/badge/Azure_AI-0B0B0B?style=flat-square&logo=microsoftazure&logoColor=39FF14)
-
-## `THE SUPERLAB` — DATA ENGINEERING
-
-![PySpark](https://img.shields.io/badge/PySpark-0B0B0B?style=flat-square&logo=apachespark&logoColor=39FF14)
-![Databricks](https://img.shields.io/badge/Databricks-0B0B0B?style=flat-square&logo=databricks&logoColor=39FF14)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-0B0B0B?style=flat-square&logo=databricks&logoColor=FFFFFF)
-![SQL](https://img.shields.io/badge/SQL-0B0B0B?style=flat-square&logo=postgresql&logoColor=FFFFFF)
-![Azure](https://img.shields.io/badge/Azure-0B0B0B?style=flat-square&logo=microsoftazure&logoColor=39FF14)
-
-## `THE LEDGER` — ANALYTICS
-
-![Power BI](https://img.shields.io/badge/Power_BI-0B0B0B?style=flat-square&logo=powerbi&logoColor=39FF14)
-![Tableau](https://img.shields.io/badge/Tableau-0B0B0B?style=flat-square&logo=tableau&logoColor=FFFFFF)
-![Streamlit](https://img.shields.io/badge/Streamlit-0B0B0B?style=flat-square&logo=streamlit&logoColor=39FF14)
-![Plotly](https://img.shields.io/badge/Plotly-0B0B0B?style=flat-square&logo=plotly&logoColor=FFFFFF)
+**`THE LEDGER` — ANALYTICS**
+Power BI · Tableau · Streamlit · Plotly
 
 ---
 
@@ -353,34 +316,6 @@ MARKET INTELLIGENCE
 
 ---
 
-# 📡 THE SURVEILLANCE FEED // LIVE GITHUB STATS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=utkarshizm&show_icons=true&hide_border=true&theme=dark&bg_color=0B0B0B&title_color=39FF14&icon_color=FFD700&text_color=F4F1E8" alt="GitHub Stats" height="165" />
-
-<img src="https://streak-stats.demolab.com/?user=utkarshizm&theme=dark&background=0B0B0B&ring=39FF14&fire=FFD700&currStreakLabel=39FF14&sideLabels=FFD700&hide_border=true" alt="GitHub Streak" height="165" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshizm&theme=react-dark&bg_color=0B0B0B&color=39FF14&line=FFD700&point=FFFFFF&hide_border=true" alt="Activity Graph" width="95%">
-
-</div>
-
----
-
-# 🚐 THE RV // CONTRIBUTION SNAKE
-
-Always rolling, always cooking. This snake eats through my GitHub contribution graph in real time — no fixed address, never sits still long enough to get caught.
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/utkarshizm/utkarshizm/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" width="100%">
-
-</div>
-
-
-
 # 📜 THE EVIDENCE LOCKER // CERTIFICATIONS
 
 * 🧠 **Google AI Professional Certificate** — Google · Coursera
@@ -423,22 +358,8 @@ Always rolling, always cooking. This snake eats through my GitHub contribution g
 
 ---
 
-<div align="center">
+**[COOK UP →](https://utkarshizm.github.io/Portfolio/)**
 
-<a href="https://utkarshizm.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/COOK_UP-0B0B0B?style=for-the-badge&logo=vercel&logoColor=39FF14">
-</a>
+📫 [Email](mailto:pandeyutkarsh060@gmail.com) • 💼 [LinkedIn](https://www.linkedin.com/in/pandeyutkarrsh/) • 💻 [GitHub](https://github.com/utkarshizm)
 
-<br><br>
-
-<a href="mailto:pandeyutkarsh060@gmail.com">📫 Email</a>
-  •   <a href="https://www.linkedin.com/in/pandeyutkarrsh/">💼 LinkedIn</a>
-  •   <a href="https://github.com/utkarshizm">💻 GitHub</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:1B998B,100:0B0B0B&height=150&section=footer&animation=fadeIn" width="100%">
-
-<sub>A1A PIZZERIA // UTKARSH PANDEY // SAY MY NAME</sub>
-
-</div>
+*A1A PIZZERIA // UTKARSH PANDEY // SAY MY NAME*
