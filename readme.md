@@ -353,21 +353,7 @@ MARKET INTELLIGENCE
 
 ---
 
-# 📡 THE HUD // LIVE GITHUB STATS
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=utkarshizm&show_icons=true&hide_border=true&theme=dark&bg_color=0B0B0B&title_color=FFD700&icon_color=39C5F1&text_color=F4F1E8" alt="GitHub Stats" height="165" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=utkarshizm&theme=dark&background=0B0B0B&ring=FFD700&fire=C41E3A&currStreakLabel=FFD700&sideLabels=39C5F1&hide_border=true" alt="GitHub Streak" height="165" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshizm&theme=react-dark&bg_color=0B0B0B&color=FFD700&line=C41E3A&point=39C5F1&hide_border=true" alt="Activity Graph" width="95%">
-
-</div>
-
----
 
 # 🛩️ THE FLIGHT PATH // CONTRIBUTION SNAKE
 
