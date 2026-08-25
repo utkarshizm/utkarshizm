@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=32&duration=3500&pause=1200&color=39FF14&center=true&vCenter=true&width=650&height=60&lines=UTKARSH+PANDEY;THE+DATA+COOK;A1A+PIZZERIA+R%26D+LAB" alt="Utkarsh Pandey" />
+<img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=32&duration=3500&pause=1200&color=39FF14&center=true&vCenter=true&width=650&height=60&lines=UTKARSH+PANDEY;THE+DATA+COOK;A1A+R%26D+LAB" alt="Utkarsh Pandey" />
 
 <div align="center">
 
