@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=32&duration=3500&pause=1200&color=39FF14&center=true&vCenter=true&width=650&height=60&lines=UTKARSH+PANDEY;THE+DATA+COOK;A1A+R%26D+LAB" alt="Utkarsh Pandey" />
 
-</div align="center">
+<div align="center">
 
 ### AI & Data Scientist — A1A R&D Lab
 
@@ -25,7 +25,7 @@
 <img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0B0B0B">
 </a>
 
-</div>
+<div align="left">
 
 ---
 
