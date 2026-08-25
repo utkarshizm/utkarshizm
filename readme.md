@@ -10,7 +10,22 @@
 
 *"I am the one who codes."*
 
-[Portfolio](https://utkarshizm.github.io/Portfolio/) • [LinkedIn](https://www.linkedin.com/in/pandeyutkarrsh/) • [Email](mailto:pandeyutkarsh060@gmail.com) • [GitHub](https://github.com/utkarshizm)
+<div align="center">
+
+<a href="https://utkarshizm.github.io/Portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0B0B0B?style=for-the-badge&logo=vercel&logoColor=39FF14&labelColor=0B0B0B">
+</a>
+<a href="https://www.linkedin.com/in/pandeyutkarrsh/">
+<img src="https://img.shields.io/badge/LINKEDIN-0B0B0B?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=0B0B0B">
+</a>
+<a href="mailto:pandeyutkarsh060@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=0B0B0B">
+</a>
+<a href="https://github.com/utkarshizm">
+<img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0B0B0B">
+</a>
+
+</div>
 
 ---
 
@@ -358,8 +373,26 @@ MARKET INTELLIGENCE
 
 ---
 
-**[COOK UP →](https://utkarshizm.github.io/Portfolio/)**
+<div align="center">
 
-📫 [Email](mailto:pandeyutkarsh060@gmail.com) • 💼 [LinkedIn](https://www.linkedin.com/in/pandeyutkarrsh/) • 💻 [GitHub](https://github.com/utkarshizm)
+<a href="https://utkarshizm.github.io/Portfolio/">
+<img src="https://img.shields.io/badge/COOK_UP-0B0B0B?style=for-the-badge&logo=vercel&logoColor=39FF14&labelColor=0B0B0B">
+</a>
+
+<br><br>
+
+<a href="mailto:pandeyutkarsh060@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=0B0B0B">
+</a>
+<a href="https://www.linkedin.com/in/pandeyutkarrsh/">
+<img src="https://img.shields.io/badge/LINKEDIN-0B0B0B?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=0B0B0B">
+</a>
+<a href="https://github.com/utkarshizm">
+<img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0B0B0B">
+</a>
+
+<br><br>
 
 *A1A PIZZERIA // UTKARSH PANDEY // SAY MY NAME*
+
+</div>
