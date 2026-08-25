@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:C41E3A,100:FFD700&height=200&section=header&text=UTKARSH%20PANDEY&fontSize=48&fontColor=FFD700&fontAlignY=38&desc=AI%20%26%20Data%20Scientist%20%E2%80%94%20Stark%20Industries%20R%26D&descAlignY=58&descSize=16&animation=fadeIn" width="100%">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Libre+Baskerville&size=19&duration=4000&pause=1000&color=FFD700&center=true&vCenter=true&width=850&height=50&lines=I+AM+IRON+MAN;AI+%26+DATA+SCIENTIST;DATA+%7C+AI+%7C+GENAI+%7C+ENGINEERING;SOMETIMES+YOU+GOTTA+RUN+BEFORE+YOU+CAN+WALK;GENIUS+%2C+BILLIONAIRE+...+WELL%2C+TWO+OUT+OF+THREE." />
+<img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=19&duration=4000&pause=1000&color=FFD700&center=true&vCenter=true&width=850&height=50&lines=I+AM+IRON+MAN;AI+%26+DATA+SCIENTIST;DATA+%7C+AI+%7C+GENAI+%7C+ENGINEERING;SOMETIMES+YOU+GOTTA+RUN+BEFORE+YOU+CAN+WALK;GENIUS+%2C+BILLIONAIRE+...+WELL%2C+TWO+OUT+OF+THREE." />
 
 <br>
 
@@ -353,21 +353,7 @@ MARKET INTELLIGENCE
 
 ---
 
-# 📡 THE HUD // LIVE GITHUB STATS
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=utkarshizm&show_icons=true&hide_border=true&theme=dark&bg_color=0B0B0B&title_color=FFD700&icon_color=39C5F1&text_color=F4F1E8" alt="GitHub Stats" height="165" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=utkarshizm&theme=dark&background=0B0B0B&ring=FFD700&fire=C41E3A&currStreakLabel=FFD700&sideLabels=39C5F1&hide_border=true" alt="GitHub Streak" height="165" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshizm&theme=react-dark&bg_color=0B0B0B&color=FFD700&line=C41E3A&point=39C5F1&hide_border=true" alt="Activity Graph" width="95%">
-
-</div>
-
----
 
 # 🛩️ THE FLIGHT PATH // CONTRIBUTION SNAKE
 
