@@ -16,7 +16,7 @@
 <img src="https://img.shields.io/badge/PORTFOLIO-0B0B0B?style=for-the-badge&logo=vercel&logoColor=39FF14&labelColor=0B0B0B">
 </a>
 <a href="https://www.linkedin.com/in/pandeyutkarrsh/">
-<img src="https://img.shields.io/badge/LINKEDIN-0B0B0B?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=0B0B0B">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0B0B0B">
 </a>
 <a href="mailto:pandeyutkarsh060@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=0B0B0B">
@@ -385,7 +385,7 @@ MARKET INTELLIGENCE
 <img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=0B0B0B">
 </a>
 <a href="https://www.linkedin.com/in/pandeyutkarrsh/">
-<img src="https://img.shields.io/badge/LINKEDIN-0B0B0B?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=0B0B0B">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0B0B0B">
 </a>
 <a href="https://github.com/utkarshizm">
 <img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0B0B0B">
