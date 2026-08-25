@@ -26,9 +26,6 @@
 <img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=FFFFFF">
 </a>
 
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=utkarshizm&label=STARK%20VISITORS&color=FFD700&style=for-the-badge&labelColor=0B0B0B" alt="visitor count">
 
 </div>
 
