@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,100:146607&height=200&section=header&text=UTKARSH%20PANDEY&fontSize=48&fontColor=39FF14&fontAlignY=38&desc=AI%20%26%20Data%20Scientist%20%E2%80%94%20Breaking%20Bad%20Data&descAlignY=58&descSize=16&animation=fadeIn" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:C41E3A,100:FFD700&height=200&section=header&text=UTKARSH%20PANDEY&fontSize=48&fontColor=FFD700&fontAlignY=38&desc=AI%20%26%20Data%20Scientist%20%E2%80%94%20Stark%20Industries%20R%26D&descAlignY=58&descSize=16&animation=fadeIn" width="100%">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Libre+Baskerville&size=19&duration=4000&pause=1000&color=39FF14&center=true&vCenter=true&width=850&height=50&lines=I+AM+THE+ONE+WHO+CODES;AI+%26+DATA+SCIENTIST;DATA+%7C+AI+%7C+GENAI+%7C+ENGINEERING;SAY+MY+NAME.;THE+LAB+IS+COOKING." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Libre+Baskerville&size=19&duration=4000&pause=1000&color=FFD700&center=true&vCenter=true&width=850&height=50&lines=I+AM+IRON+MAN;AI+%26+DATA+SCIENTIST;DATA+%7C+AI+%7C+GENAI+%7C+ENGINEERING;SOMETIMES+YOU+GOTTA+RUN+BEFORE+YOU+CAN+WALK;GENIUS+%2C+BILLIONAIRE+...+WELL%2C+TWO+OUT+OF+THREE." />
 
 <br>
 
-<img src="https://img.shields.io/badge/SAY_MY_NAME-0B0B0B?style=for-the-badge&labelColor=0B0B0B&color=39FF14">
+<img src="https://img.shields.io/badge/ARC_REACTOR_ONLINE-0B0B0B?style=for-the-badge&labelColor=0B0B0B&color=39C5F1">
 
 <br><br>
 
 <a href="https://utkarshizm.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0B0B0B?style=for-the-badge&logo=vercel&logoColor=39FF14">
+<img src="https://img.shields.io/badge/PORTFOLIO-0B0B0B?style=for-the-badge&logo=vercel&logoColor=FFD700">
 </a>
 
 <a href="https://www.linkedin.com/in/pandeyutkarrsh/">
@@ -19,7 +19,7 @@
 </a>
 
 <a href="mailto:pandeyutkarsh060@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=39FF14">
+<img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=FFD700">
 </a>
 
 <a href="https://github.com/utkarshizm">
@@ -28,111 +28,110 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=utkarshizm&label=LAB%20VISITORS&color=39FF14&style=for-the-badge&labelColor=0B0B0B" alt="visitor count">
+<img src="https://komarev.com/ghpvc/?username=utkarshizm&label=STARK%20VISITORS&color=FFD700&style=for-the-badge&labelColor=0B0B0B" alt="visitor count">
 
 </div>
 
 ---
 
-# 🧪 THE COOK // PROFILE
+# 🔴 THE MARK SUIT // PROFILE
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│                     ELEMENT: DATA (Da)                       │
-│                     ATOMIC WEIGHT: 99.1% PURE                │
+│                   STARK INDUSTRIES — R&D DIVISION            │
 ├──────────────────────────────────────────────────────────────┤
 │                                                              │
-│  NAME ................ UTKARSH PANDEY                        │
-│  ALIAS ............... HEISENBERG OF DATA                    │
-│  POSITION ............ AI & DATA SCIENTIST                   │
-│  STATUS .............. COOKING                                │
-│  OPERATIONS .......... DATA • AI • ENGINEERING               │
+│  ALIAS ................ UTKARSH PANDEY                       │
+│  DESIGNATION .......... THE DATA AVENGER                     │
+│  POSITION ............. AI & DATA SCIENTIST                  │
+│  REACTOR STATUS ....... ONLINE                                │
+│  OPERATIONS ........... DATA • AI • ENGINEERING              │
 │                                                              │
-│  SPECIALTIES:                                                │
+│  SUIT SYSTEMS:                                                │
 │  ─────────────────────────────────────────────────────────   │
 │  DATA SCIENCE                                                 │
 │  DATA ENGINEERING                                              │
 │  GENERATIVE AI                                                │
 │  BUSINESS INTELLIGENCE                                        │
 │                                                              │
-│  CURRENT COOK:                                                │
+│  MISSION LOG:                                                 │
 │  ─────────────────────────────────────────────────────────   │
-│  TURNING RAW DATA INTO 99.1% PURE INTELLIGENCE                │
+│  TURNING RAW DATA INTO ACTIONABLE INTELLIGENCE                │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-> **"I am not in the data business. I am in the empire business."**
+> **"I am not the hero types, clearly — but I build things that hold the line while I figure that part out."**
 
-I'm **Utkarsh Pandey**, a final-year Electronics & Communication Engineering student cooking up systems across **Data Science, Data Engineering, Generative AI, and Business Intelligence**.
+I'm **Utkarsh Pandey**, a final-year Electronics & Communication Engineering student building systems across **Data Science, Data Engineering, Generative AI, and Business Intelligence** — running my own R&D lab, one prototype at a time.
 
-My work ranges from **large-scale ETL pipelines** to **RAG applications** and interactive analytics — every batch tested, every pipeline pure.
+My work ranges from **large-scale ETL pipelines** to **RAG applications** and interactive analytics systems.
 
 🎓 **B.Tech, Electronics & Communication Engineering**
 JSS Academy of Technical Education, Noida · 2023 – 2027
 
-🧪 **Core:** Data Science · Data Engineering · Generative AI
+🔴 **Core:** Data Science · Data Engineering · Generative AI
 
-🌱 Currently synthesizing **RAG pipelines, AI agents, and LLM applications**
+🌱 Currently prototyping **RAG pipelines, AI agents, and LLM applications**
 
 🎯 Seeking **Data Science, AI, GenAI, or Data Engineering internships**
 
-⚡ Ran a **100+ member operation** (technology community, led not laundered)
+⚡ Led a **100+ member Avengers Initiative** (technology community)
 
 ---
 
-# 🥼 THE LAB // SKILLS
+# ⚙️ THE SUIT SYSTEMS // SKILLS
 
-## `THE FORMULA` — AI & MACHINE LEARNING
+## `J.A.R.V.I.S.` — AI & MACHINE LEARNING
 
-![Python](https://img.shields.io/badge/Python-0B0B0B?style=flat-square&logo=python&logoColor=39FF14)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-0B0B0B?style=flat-square&logo=scikitlearn&logoColor=39FF14)
+![Python](https://img.shields.io/badge/Python-0B0B0B?style=flat-square&logo=python&logoColor=FFD700)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-0B0B0B?style=flat-square&logo=scikitlearn&logoColor=FFD700)
 ![Pandas](https://img.shields.io/badge/Pandas-0B0B0B?style=flat-square&logo=pandas&logoColor=FFFFFF)
 ![NumPy](https://img.shields.io/badge/NumPy-0B0B0B?style=flat-square&logo=numpy&logoColor=FFFFFF)
 
-## `THE PARTNER` — GENERATIVE AI
+## `FRIDAY` — GENERATIVE AI
 
 ![LangChain](https://img.shields.io/badge/LangChain-0B0B0B?style=flat-square&logo=langchain&logoColor=FFFFFF)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-0B0B0B?style=flat-square&logo=openai&logoColor=FFFFFF)
-![Gemini](https://img.shields.io/badge/Google_Gemini-0B0B0B?style=flat-square&logo=googlegemini&logoColor=39FF14)
-![Azure AI](https://img.shields.io/badge/Azure_AI-0B0B0A?style=flat-square&logo=microsoftazure&logoColor=39FF14)
+![Gemini](https://img.shields.io/badge/Google_Gemini-0B0B0B?style=flat-square&logo=googlegemini&logoColor=FFD700)
+![Azure AI](https://img.shields.io/badge/Azure_AI-0B0B0B?style=flat-square&logo=microsoftazure&logoColor=FFD700)
 
-## `THE SUPERLAB` — DATA ENGINEERING
+## `STARK R&D LAB` — DATA ENGINEERING
 
-![PySpark](https://img.shields.io/badge/PySpark-0B0B0B?style=flat-square&logo=apachespark&logoColor=39FF14)
-![Databricks](https://img.shields.io/badge/Databricks-0B0B0B?style=flat-square&logo=databricks&logoColor=39FF14)
+![PySpark](https://img.shields.io/badge/PySpark-0B0B0B?style=flat-square&logo=apachespark&logoColor=FFD700)
+![Databricks](https://img.shields.io/badge/Databricks-0B0B0B?style=flat-square&logo=databricks&logoColor=FFD700)
 ![Delta Lake](https://img.shields.io/badge/Delta_Lake-0B0B0B?style=flat-square&logo=databricks&logoColor=FFFFFF)
 ![SQL](https://img.shields.io/badge/SQL-0B0B0B?style=flat-square&logo=postgresql&logoColor=FFFFFF)
-![Azure](https://img.shields.io/badge/Azure-0B0B0B?style=flat-square&logo=microsoftazure&logoColor=39FF14)
+![Azure](https://img.shields.io/badge/Azure-0B0B0B?style=flat-square&logo=microsoftazure&logoColor=FFD700)
 
-## `THE BOOKS` — ANALYTICS (Laundering the Numbers)
+## `HUD DISPLAY` — ANALYTICS
 
-![Power BI](https://img.shields.io/badge/Power_BI-0B0B0B?style=flat-square&logo=powerbi&logoColor=39FF14)
+![Power BI](https://img.shields.io/badge/Power_BI-0B0B0B?style=flat-square&logo=powerbi&logoColor=FFD700)
 ![Tableau](https://img.shields.io/badge/Tableau-0B0B0B?style=flat-square&logo=tableau&logoColor=FFFFFF)
-![Streamlit](https://img.shields.io/badge/Streamlit-0B0B0B?style=flat-square&logo=streamlit&logoColor=39FF14)
+![Streamlit](https://img.shields.io/badge/Streamlit-0B0B0B?style=flat-square&logo=streamlit&logoColor=FFD700)
 ![Plotly](https://img.shields.io/badge/Plotly-0B0B0B?style=flat-square&logo=plotly&logoColor=FFFFFF)
 
 ---
 
-# ☠️ THE COOKS // MAJOR OPERATIONS
+# 🚀 THE HALL OF ARMOR // MAJOR BUILDS
 
-## I. 🚕 NYC TAXI ETL PIPELINE
+## MARK I. 🚕 NYC TAXI ETL PIPELINE
 
 ### `PYSPARK` `DATABRICKS` `DELTA LAKE` `AZURE`
 
 ```text
-BATCH STATUS: ████████████████████ 99.1% PURE
+SUIT STATUS: ████████████████████ FLIGHT READY
 
-OPERATION ............... NYC TAXI DATA
-VOLUME ................... 3.5M+ RECORDS / MONTH
-SUPERLAB .................. AZURE DATABRICKS
-COOK ARCHITECTURE ........ BRONZE → SILVER → GOLD
-AUTOMATION ............... DATABRICKS WORKFLOW
+BUILD ..................... NYC TAXI DATA
+VOLUME ..................... 3.5M+ RECORDS / MONTH
+WORKSHOP ................... AZURE DATABRICKS
+ARCHITECTURE ............... BRONZE → SILVER → GOLD
+AUTOPILOT .................. DATABRICKS WORKFLOW
 ```
 
-### THE COOK
+### THE BUILD LOG
 
-A scalable **Bronze → Silver → Gold** ETL pipeline processing real-world NYC TLC taxi data on Azure Databricks — every batch cooked to spec, every impurity filtered out.
+A scalable **Bronze → Silver → Gold** ETL pipeline processing real-world NYC TLC taxi data on Azure Databricks — every part stress-tested before it flies.
 
 ```text
                      NYC TLC DATA
@@ -156,53 +155,53 @@ A scalable **Bronze → Silver → Gold** ETL pipeline processing real-world NYC
                └─────────┬──────────┘
                          │
                          ▼
-                   99.1% PURE DATA
+                  FLIGHT-READY DATA
 ```
 
-### THE CONTAMINATION
+### THE SYSTEM FAILURE
 
-The batch turned up a **corrupted $863K fare on a 1.6-mile trip** — a bad cook that skewed revenue aggregates by roughly **5×**.
+Diagnostics flagged a **corrupted $863K fare on a 1.6-mile trip** — a critical fault skewing revenue aggregates by roughly **5×**.
 
-Quality control was tightened. An explicit validation filter now keeps the product pure, batch after batch.
+Failure resolved. An explicit validation filter now runs pre-flight checks on every batch.
 
-### THE YIELD
+### SUIT SPECS
 
 * 🚕 **3.5M+ records/month**
 * 🏗️ Bronze → Silver → Gold architecture
-* ☠️ **$863K contamination detected & removed**
+* 🚨 **$863K anomaly detected & neutralized**
 * 🛡️ Explicit validation filtering
 * 📊 `percentile_approx` for scalable aggregation
 * 🔄 Databricks Workflow orchestration
-* 🚨 Failure-alert stage
-* 🧪 Deterministic across **3 consecutive cooks**
+* 📡 Failure-alert stage
+* 🧪 Deterministic across **3 consecutive runs**
 * 📅 Self-updating date logic
 * ☁️ Azure Databricks
 * 🗄️ Delta Lake
 * 🔐 Unity Catalog
 
-**THE INGREDIENTS:**
+**COMPONENTS:**
 `PySpark` `Python` `Databricks` `Delta Lake` `Unity Catalog`
 
-### [READ THE DEA FILE →](https://github.com/utkarshizm/nyc-taxi-etl-pipeline)
+### [OPEN THE BLUEPRINTS →](https://github.com/utkarshizm/nyc-taxi-etl-pipeline)
 
 ---
 
-## II. 🧠 DOCSOFT
+## MARK II. 🧠 DOCSOFT
 
-### THE ENTERPRISE OPERATION
+### THE J.A.R.V.I.S. PROTOTYPE
 
 ### `RAG` `LANGCHAIN` `FASTAPI` `PINECONE`
 
 ```text
-BATCH STATUS: ████████████████████ 99.1% PURE
+SUIT STATUS: ████████████████████ FLIGHT READY
 
-OPERATION ............... DOCUMENT INTELLIGENCE
-RETRIEVAL ................ VECTOR + RERANKING
-VERIFICATION ............. CITATION TRACING
-DISTRIBUTION .............. DOCKER
+BUILD ..................... DOCUMENT INTELLIGENCE
+RETRIEVAL .................. VECTOR + RERANKING
+VERIFICATION ............... CITATION TRACING
+DEPLOYMENT .................. DOCKER
 ```
 
-A production-grade RAG system for natural-language Q&A across enterprise documents — no cut product, every answer traceable back to its source.
+A production-grade RAG system for natural-language Q&A across enterprise documents — no guesswork, every answer backed by a traceable source, just like FRIDAY citing her sources mid-flight.
 
 ```text
 DOCUMENTS
@@ -225,7 +224,7 @@ CITATION-VERIFIED
      ANSWER
 ```
 
-### THE YIELD
+### SUIT SPECS
 
 * 🧠 Semantic chunking
 * 🔎 Vector retrieval
@@ -237,32 +236,32 @@ CITATION-VERIFIED
 * ⚡ **1.48s p50** load-test latency
 * 🧪 **6/6 document facts** resolved
 
-**THE INGREDIENTS:**
+**COMPONENTS:**
 `FastAPI` `Docker` `LangChain` `Pinecone` `Gemini`
 
-### [WALK INTO THE LAB →](https://docsoft-tueu.onrender.com/docs)
+### [TALK TO FRIDAY →](https://docsoft-tueu.onrender.com/docs)
 
 ### [SOURCE CODE →](https://github.com/utkarshizm/DocSoft)
 
 ---
 
-## III. 💰 OLIST
+## MARK III. 💰 OLIST
 
-### THE MONEY LAUNDERING OPERATION
+### THE STARK LEDGER
 
 ### `SQL` `PYTHON` `STREAMLIT`
 
 ```text
-BATCH STATUS: ████████████████████ 99.1% PURE
+SUIT STATUS: ████████████████████ FLIGHT READY
 
-CUSTOMERS ................ 94,398
-REVENUE ................... R$15.6M
-AT-RISK CUSTOMERS ....... 23,082
-REVENUE AT RISK ........ 39.6%
-PROJECTED ROI .......... ~900%
+CUSTOMERS ................. 94,398
+REVENUE .................... R$15.6M
+FLIGHT RISK ................ 23,082
+REVENUE AT RISK ............ 39.6%
+PROJECTED ROI ............... ~900%
 ```
 
-An end-to-end analytics system investigating customer behavior, revenue concentration, and retention risk — tracking where the money's leaking before the whole operation goes under.
+An end-to-end analytics system investigating customer behavior, revenue concentration, and retention risk — tracking the burn rate before the board comes asking questions.
 
 ```text
 94,398 CUSTOMERS
@@ -286,7 +285,7 @@ ACTION STRATEGY
    ~900% ROI
 ```
 
-### THE YIELD
+### SUIT SPECS
 
 * 👥 **94,398 customers**
 * 💰 **R$15.6M revenue**
@@ -295,29 +294,29 @@ ACTION STRATEGY
 * 🎯 Reactivation strategy
 * 📈 Projected approximately **900% ROI**
 
-**THE INGREDIENTS:**
+**COMPONENTS:**
 `SQL` `Python` `Streamlit`
 
-### [REVIEW THE OPERATION →](https://olist-revenue-retention.streamlit.app/)
+### [REVIEW THE LEDGER →](https://olist-revenue-retention.streamlit.app/)
 
 ---
 
-## IV. 🍽️ ZOMATO
+## MARK IV. 🍽️ ZOMATO
 
-### THE TERRITORY OPERATION
+### THE RECON SCAN
 
 ### `PYTHON` `POWER BI` `DAX`
 
 ```text
-BATCH STATUS: ████████████████████ 99.1% PURE
+SUIT STATUS: ████████████████████ FLIGHT READY
 
-RECORDS ................... 51,717+
-DISTRIBUTION ................ POWER BI
-ANALYSIS .................... MARKET SEGMENTS
-SURVEILLANCE ................ GEOGRAPHIC HEAT MAPS
+RECORDS ..................... 51,717+
+DISTRIBUTION ................. POWER BI
+ANALYSIS ...................... MARKET SEGMENTS
+SURVEILLANCE .................. GEOGRAPHIC HEAT MAPS
 ```
 
-Cleaned and analyzed **51,717+ Bangalore restaurant records** to map out high-opportunity territory before anyone else could move in.
+Cleaned and analyzed **51,717+ Bangalore restaurant records** — a full recon sweep to map out high-opportunity territory before anyone else got there.
 
 ```text
 51,717+ RECORDS
@@ -338,7 +337,7 @@ POWER BI DASHBOARD
 MARKET INTELLIGENCE
 ```
 
-### THE YIELD
+### SUIT SPECS
 
 * 🧹 **51,717+ records** cleaned
 * 📊 Interactive Power BI dashboard
@@ -347,32 +346,32 @@ MARKET INTELLIGENCE
 * 🔄 Cross-chart filtering
 * 🎯 High-opportunity market segments
 
-**THE INGREDIENTS:**
+**COMPONENTS:**
 `Python` `Pandas` `Power BI` `DAX`
 
-### [VIEW THE TERRITORY →](https://utkrsh.lovable.app/projects/zomato)
+### [RUN THE SCAN →](https://utkrsh.lovable.app/projects/zomato)
 
 ---
 
-# 📈 THE SURVEILLANCE FEED // LIVE GITHUB STATS
+# 📡 THE HUD // LIVE GITHUB STATS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=utkarshizm&show_icons=true&hide_border=true&theme=dark&bg_color=0B0B0B&title_color=39FF14&icon_color=39FF14&text_color=F4F1E8" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=utkarshizm&show_icons=true&hide_border=true&theme=dark&bg_color=0B0B0B&title_color=FFD700&icon_color=39C5F1&text_color=F4F1E8" alt="GitHub Stats" height="165" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=utkarshizm&theme=dark&background=0B0B0B&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=39FF14&hide_border=true" alt="GitHub Streak" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=utkarshizm&theme=dark&background=0B0B0B&ring=FFD700&fire=C41E3A&currStreakLabel=FFD700&sideLabels=39C5F1&hide_border=true" alt="GitHub Streak" height="165" />
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshizm&theme=react-dark&bg_color=0B0B0B&color=39FF14&line=39FF14&point=FFFFFF&hide_border=true" alt="Activity Graph" width="95%">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshizm&theme=react-dark&bg_color=0B0B0B&color=FFD700&line=C41E3A&point=39C5F1&hide_border=true" alt="Activity Graph" width="95%">
 
 </div>
 
 ---
 
-# 🐍 THE CHASE // CONTRIBUTION SNAKE
+# 🛩️ THE FLIGHT PATH // CONTRIBUTION SNAKE
 
-The RV is always moving. This snake eats through my GitHub contribution graph in real time.
+Powered flight, always tracking. This snake eats through my GitHub contribution graph in real time.
 
 <div align="center">
 
@@ -407,11 +406,11 @@ The RV is always moving. This snake eats through my GitHub contribution graph in
 >         env:
 >           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 > ```
-> Push it once, let the Action run, and the snake starts eating.
+> Push it once, let the Action run, and the flight path starts tracking.
 
 ---
 
-# 📜 THE DON'S LEDGER // CERTIFICATIONS
+# 📜 STARK INDUSTRIES ARCHIVES // CERTIFICATIONS
 
 * 🧠 **Google AI Professional Certificate** — Google · Coursera
 * ☁️ **Azure AI Essentials Professional Certificate** — Microsoft · LinkedIn
@@ -425,12 +424,12 @@ The RV is always moving. This snake eats through my GitHub contribution graph in
 
 ---
 
-# 📋 THE EVIDENCE BOARD
+# 🔧 THE WORKSHOP DIAGNOSTICS // CURRENT STATUS
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
-│                    CURRENT OPERATIONS                        │
+│                    SUIT SYSTEMS CHECK                        │
 │                                                              │
 │  [✓] DATA SCIENCE                                            │
 │  [✓] MACHINE LEARNING                                        │
@@ -456,7 +455,7 @@ The RV is always moving. This snake eats through my GitHub contribution graph in
 <div align="center">
 
 <a href="https://utkarshizm.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/ENTER_THE_LAB-0B0B0B?style=for-the-badge&logo=vercel&logoColor=39FF14">
+<img src="https://img.shields.io/badge/SUIT_UP-0B0B0B?style=for-the-badge&logo=vercel&logoColor=FFD700">
 </a>
 
 <br><br>
@@ -467,8 +466,8 @@ The RV is always moving. This snake eats through my GitHub contribution graph in
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:146607,100:0B0B0B&height=150&section=footer&animation=fadeIn" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:C41E3A,100:8B0000&height=150&section=footer&animation=fadeIn" width="100%">
 
-<sub>99.1% PURE // UTKARSH PANDEY // THE LAB IS ALWAYS OPEN</sub>
+<sub>STARK INDUSTRIES // UTKARSH PANDEY // GENIUS, BILLIONAIRE... WELL, TWO OUT OF THREE</sub>
 
 </div>
