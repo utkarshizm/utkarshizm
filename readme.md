@@ -1,10 +1,20 @@
-<div align="center">
-  <img src="./assets/banner.png" alt="Utkarsh Pandey — status check" width="100%" />
-</div>
+```
+$ ./status_check.sh --engineer=utkarsh_pandey
 
-<br>
+DocSoft (RAG API)        prod       p95 2.16s      eval 6/6         OK
+NYC Taxi ETL Pipeline    prod       3.5M rec/mo    anomaly caught   OK
+Olist Revenue Analysis   shipped    94,398 cust    ROI +900%        OK
+Salesforce Agentforce    certified  84 badges      4 superbadges    OK
 
-Finishing a B.Tech in Electronics & Communication Engineering at JSS Academy of Technical Education (2023–2027). Most of my work comes down to two problems: getting language models to give correct, sourced answers, and making sure the data feeding them doesn't quietly break under scale.
+$ echo $STATUS
+open to AI / GenAI / Data Engineering internships
+```
+
+# Utkarsh Pandey
+
+AI engineer specializing in retrieval-augmented generation and applied data systems, finishing a B.Tech in Electronics & Communication Engineering at JSS Academy of Technical Education (2023–2027).
+
+Most of my work comes down to two problems: getting language models to give correct, sourced answers, and making sure the data feeding them doesn't quietly break under scale.
 
 [Portfolio](https://utkarshizm.github.io/Portfolio/) / [LinkedIn](https://www.linkedin.com/in/utkarsh-pandey-076286298) / [Trailhead](https://www.salesforce.com/trailblazer/utcarssh) / pandeyutkarsh060@gmail.com
 
