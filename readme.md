@@ -1,8 +1,10 @@
-# Utkarsh Pandey
+<div align="center">
+  <img src="./assets/banner.png" alt="Utkarsh Pandey — status check" width="100%" />
+</div>
 
-AI engineer specializing in retrieval-augmented generation and applied data systems, finishing a B.Tech in Electronics & Communication Engineering at JSS Academy of Technical Education (2023–2027).
+<br>
 
-Most of my work comes down to two problems: getting language models to give correct, sourced answers, and making sure the data feeding them doesn't quietly break under scale. Recent work spans a multi-tenant RAG API running in production, a 3.5M-record-a-month ETL pipeline on Databricks, and four Salesforce Agentforce superbadges.
+Finishing a B.Tech in Electronics & Communication Engineering at JSS Academy of Technical Education (2023–2027). Most of my work comes down to two problems: getting language models to give correct, sourced answers, and making sure the data feeding them doesn't quietly break under scale.
 
 [Portfolio](https://utkarshizm.github.io/Portfolio/) / [LinkedIn](https://www.linkedin.com/in/utkarsh-pandey-076286298) / [Trailhead](https://www.salesforce.com/trailblazer/utcarssh) / pandeyutkarsh060@gmail.com
 
