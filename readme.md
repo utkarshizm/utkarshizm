@@ -1,398 +1,223 @@
-<div align="center">
+# Utkarsh Pandey
+**AI Engineer & Data Scientist** — building production AI systems and the data infrastructure underneath them
 
-<img src="https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=32&duration=3500&pause=1200&color=39FF14&center=true&vCenter=true&width=650&height=60&lines=UTKARSH+PANDEY;THE+DATA+COOK;A1A+R%26D+LAB" alt="Utkarsh Pandey" />
+Final-year Electronics & Communication Engineering student specializing in GenAI/LLM engineering, backed by hands-on data engineering and analytics work. I don't just prototype with LLMs — I deploy, evaluate, and scale them.
 
-<div align="center">
+🎓 B.Tech, Electronics & Communication Engineering — JSS Academy of Technical Education, Noida · 2023–2027
+🧠 Core: Generative AI · Data Engineering · Data Science · Business Intelligence
+🌱 Currently building: AI agents, advanced RAG systems, and production LLM applications
+🎯 Seeking: Data Science, AI, GenAI, or Data Engineering internships
+⚡ Leading a 100+ member technical community at OdNest, JSS Academy
 
-### AI & Data Scientist — A1A R&D Lab
-
-**COOK STATUS: ACTIVE**
-
-*"I am the one who codes."*
-
-<div align="center">
-
-<a href="https://utkarshizm.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0B0B0B?style=for-the-badge&logo=vercel&logoColor=39FF14&labelColor=0B0B0B">
-</a>
-<a href="https://www.linkedin.com/in/pandeyutkarrsh/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0B0B0B">
-</a>
-<a href="mailto:pandeyutkarsh060@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=0B0B0B">
-</a>
-<a href="https://github.com/utkarshizm">
-<img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0B0B0B">
-</a>
-
-<div align="left">
+📍 India · 🌐 [Portfolio](https://utkarshizm.github.io/Portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/utkarsh-pandey-076286298) · 🏆 [Salesforce Trailblazer Profile](https://www.salesforce.com/trailblazer/utcarssh)
 
 ---
 
-# 🧪 THE DEA FILE // PROFILE
+## Skills
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                  A1A PIZZERIA — R&D DIVISION                  │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  ALIAS ................ UTKARSH PANDEY                       │
-│  DESIGNATION .......... THE DATA COOK                        │
-│  POSITION ............. AI & DATA SCIENTIST                  │
-│  PURITY ............... 99.1%                                 │
-│  OPERATIONS ........... DATA • AI • ENGINEERING              │
-│                                                              │
-│  LAB EQUIPMENT:                                                │
-│  ─────────────────────────────────────────────────────────   │
-│  DATA SCIENCE                                                 │
-│  DATA ENGINEERING                                              │
-│  GENERATIVE AI                                                │
-│  BUSINESS INTELLIGENCE                                        │
-│                                                              │
-│  COOK LOG:                                                    │
-│  ─────────────────────────────────────────────────────────   │
-│  TURNING RAW DATA INTO PURE, ACTIONABLE INTELLIGENCE           │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+**AI & Machine Learning**
+Python · Scikit-learn · Pandas · NumPy
 
-> **"I'm not the hero type, clearly — but what I cook holds 99% purity while I figure the rest out."**
+**Generative AI**
+LangChain · RAG · Vector Databases (Pinecone) · AI Agents · Prompt Engineering · Google Gemini API · OpenAI API
 
-I'm **Utkarsh Pandey**, a final-year Electronics & Communication Engineering student running a one-man superlab across **Data Science, Data Engineering, Generative AI, and Business Intelligence** — no shortcuts, no impurities, every batch tested before it ships.
+**Data Engineering**
+PySpark · Spark SQL · Databricks · Delta Lake · SQL · Azure
 
-My work ranges from **large-scale ETL pipelines** to **RAG applications** and interactive analytics systems — the kind of operation that stays clean, stays hidden in plain sight, and still moves product.
+**BI & Analytics**
+Power BI · Tableau · DAX · Streamlit · Plotly · Statistics · EDA
 
-🎓 **B.Tech, Electronics & Communication Engineering**
-JSS Academy of Technical Education, Noida · 2023 – 2027
-
-🧪 **Core:** Data Science · Data Engineering · Generative AI
-
-🌱 Currently cooking up **RAG pipelines, AI agents, and LLM applications**
-
-🎯 Seeking **Data Science, AI, GenAI, or Data Engineering internships**
-
-⚡ Ran a **100+ member operation** (technology community) — everybody answered to the same lab
+**Enterprise AI Platforms**
+Salesforce Agentforce · Apex · Prompt Builder · Data 360
 
 ---
 
-# ⚗️ THE LAB EQUIPMENT // SKILLS
+## Featured Projects
 
-**`HEISENBERG'S METHOD` — AI & MACHINE LEARNING**
-Python · Scikit-Learn · Pandas · NumPy
+### 🚕 NYC Taxi ETL Pipeline
+**PySpark · Databricks · Delta Lake · Azure**
 
-**`BLUE SKY` — GENERATIVE AI**
-LangChain · OpenAI API · Google Gemini · Azure AI
+A scalable Bronze → Silver → Gold ETL pipeline processing real-world NYC TLC taxi trip data on Azure Databricks.
 
-**`THE SUPERLAB` — DATA ENGINEERING**
-PySpark · Databricks · Delta Lake · SQL · Azure
+```
+NYC TLC DATA
+     │
+     ▼
+┌─────────────┐
+│   BRONZE    │  Raw data
+└──────┬──────┘
+       ▼
+┌─────────────┐
+│   SILVER    │  Cleaned + validated
+└──────┬──────┘
+       ▼
+┌─────────────┐
+│    GOLD     │  Analytics-ready
+└──────┬──────┘
+       ▼
+ ANALYTICS-READY DATA
+```
 
-**`THE LEDGER` — ANALYTICS**
-Power BI · Tableau · Streamlit · Plotly
+**Highlights**
+- 3.5M+ records/month processed
+- Bronze → Silver → Gold architecture with a scheduled, dependency-linked Databricks Workflow (ETL → validation → failure alert)
+- Caught and fixed a live data-quality bug: a corrupted $863K fare on a 1.6-mile trip was skewing revenue aggregates ~5×; added an explicit validation filter to catch it going forward
+- `percentile_approx` used for sub-linear-cost duration metrics at scale
+- Verified deterministic output across 3 consecutive runs on 2.8M+ rows
+- Zero-maintenance, self-updating date logic
+- Redeployed on Azure Databricks as managed Delta Lake tables under Unity Catalog
+
+**Stack:** PySpark · Python · Databricks · Delta Lake · Unity Catalog
+
+[View Blueprints →](https://github.com/utkarshizm/nyc-taxi-etl-pipeline)
 
 ---
 
-# 🚐 THE RV // MAJOR BATCHES
+### 🧠 DocSoft — Multi-Tenant RAG API
+**RAG · LangChain · FastAPI · Pinecone**
 
-## BATCH #001 — 🚕 THE SUPERLAB PIPELINE (NYC TAXI ETL)
+A production-grade Retrieval-Augmented Generation system for natural-language Q&A across enterprise documents — every answer traced back to its source.
 
-### `PYSPARK` `DATABRICKS` `DELTA LAKE` `AZURE`
-
-```text
-COOK STATUS: ████████████████████ 99.1% PURE
-
-BUILD ..................... NYC TAXI DATA
-VOLUME ..................... 3.5M+ RECORDS / MONTH
-LAB LOCATION ................ AZURE DATABRICKS
-PROCESS .................... BRONZE → SILVER → GOLD
-AUTOPILOT .................. DATABRICKS WORKFLOW
+```
+ DOCUMENTS
+     │
+     ▼
+ SEMANTIC CHUNKING
+     │
+     ▼
+ VECTOR SEARCH
+     │
+     ▼
+ CROSS-ENCODER RERANKING
+     │
+     ▼
+    LLM
+     │
+     ▼
+ CITATION-VERIFIED ANSWER
 ```
 
-### THE COOK LOG
+**Highlights**
+- Multi-tenant data isolation enforced via namespace-scoped API keys
+- Async threadpool offloading, zero-touch CI/CD via GitHub Actions (→ Render)
+- Load-tested under concurrent traffic: 1.48s p50 / 2.16s p95 latency; identified an unhandled 429→500 rate-limit failure at 5 concurrent users
+- Deterministic evaluation harness: RAG-grounded responses resolved 6/6 facts the base LLM couldn't answer alone (0/6), correctly declining when context was insufficient
 
-A scalable **Bronze → Silver → Gold** ETL pipeline processing real-world NYC TLC taxi data on Azure Databricks — every batch cooked to spec, every impurity filtered out before it hits the street.
+**Stack:** FastAPI · Docker · LangChain · Pinecone · Gemini API · GitHub Actions
 
-```text
-                     NYC TLC DATA
-                          │
-                          ▼
-               ┌────────────────────┐
-               │      BRONZE        │
-               │     RAW DATA       │
-               └─────────┬──────────┘
-                         │
-                         ▼
-               ┌────────────────────┐
-               │      SILVER        │
-               │ CLEAN + VALIDATE   │
-               └─────────┬──────────┘
-                         │
-                         ▼
-               ┌────────────────────┐
-               │       GOLD         │
-               │ ANALYTICS READY    │
-               └─────────┬──────────┘
-                         │
-                         ▼
-                   STREET-READY DATA
-```
-
-### THE CONTAMINATION
-
-Diagnostics flagged a **corrupted $863K fare on a 1.6-mile trip** — a bad batch skewing revenue aggregates by roughly **5×**.
-
-Contamination purged. An explicit validation filter now quality-checks every batch before it ships.
-
-### BATCH SPECS
-
-* 🚕 **3.5M+ records/month**
-* 🏗️ Bronze → Silver → Gold architecture
-* 🚨 **$863K anomaly detected & neutralized**
-* 🛡️ Explicit validation filtering
-* 📊 `percentile_approx` for scalable aggregation
-* 🔄 Databricks Workflow orchestration
-* 📡 Failure-alert stage
-* 🧪 Deterministic across **3 consecutive runs**
-* 📅 Self-updating date logic
-* ☁️ Azure Databricks
-* 🗄️ Delta Lake
-* 🔐 Unity Catalog
-
-**INGREDIENTS:**
-`PySpark` `Python` `Databricks` `Delta Lake` `Unity Catalog`
-
-### [OPEN THE BLUEPRINTS →](https://github.com/utkarshizm/nyc-taxi-etl-pipeline)
+[Live Demo →](https://docsoft-tueu.onrender.com/docs) · [Source →](https://github.com/utkarshizm/DocSoft)
 
 ---
 
-## BATCH #002 — 🧠 BLUE SKY (DOCSOFT)
+### 💰 Olist — Revenue & Retention Analysis
+**SQL · Streamlit**
 
-### THE SIGNATURE COOK
+An end-to-end analytics system investigating customer behavior, revenue concentration, and retention risk.
 
-### `RAG` `LANGCHAIN` `FASTAPI` `PINECONE`
-
-```text
-COOK STATUS: ████████████████████ 99.1% PURE
-
-BUILD ..................... DOCUMENT INTELLIGENCE
-RETRIEVAL .................. VECTOR + RERANKING
-VERIFICATION ............... CITATION TRACING
-DISTRIBUTION ................ DOCKER
 ```
-
-A production-grade RAG system for natural-language Q&A across enterprise documents — no unverified claims move product here, every answer traced back to its source like a batch to its lab.
-
-```text
-DOCUMENTS
-    │
-    ▼
-SEMANTIC CHUNKING
-    │
-    ▼
-VECTOR SEARCH
-    │
-    ▼
-CROSS-ENCODER
-RERANKING
-    │
-    ▼
-     LLM
-    │
-    ▼
-CITATION-VERIFIED
-     ANSWER
-```
-
-### BATCH SPECS
-
-* 🧠 Semantic chunking
-* 🔎 Vector retrieval
-* 🎯 Cross-encoder reranking
-* 📚 Page-level citation tracing
-* 🔐 Tenant isolation
-* 🐳 Docker deployment
-* 🔄 CI/CD
-* ⚡ **1.48s p50** load-test latency
-* 🧪 **6/6 document facts** resolved
-
-**INGREDIENTS:**
-`FastAPI` `Docker` `LangChain` `Pinecone` `Gemini`
-
-### [SAMPLE THE PRODUCT →](https://docsoft-tueu.onrender.com/docs)
-
-### [SOURCE CODE →](https://github.com/utkarshizm/DocSoft)
-
----
-
-## BATCH #003 — 💰 THE LEDGER (OLIST)
-
-### KEEPING THE BOOKS CLEAN
-
-### `SQL` `PYTHON` `STREAMLIT`
-
-```text
-COOK STATUS: ████████████████████ 99.1% PURE
-
-CUSTOMERS ................. 94,398
-REVENUE .................... R$15.6M
-FLIGHT RISK ................ 23,082
-REVENUE AT RISK ............ 39.6%
-PROJECTED ROI ............... ~900%
-```
-
-An end-to-end analytics system investigating customer behavior, revenue concentration, and retention risk — tracking every dollar before anyone comes asking where it went.
-
-```text
 94,398 CUSTOMERS
-       │
-       ▼
-      SQL
-       │
-       ▼
+      │
+      ▼
+     SQL
+      │
+      ▼
  SEGMENTATION
-       │
-       ▼
-REVENUE ANALYSIS
-       │
-       ▼
-RETENTION RISK
-       │
-       ▼
-ACTION STRATEGY
-       │
-       ▼
-   ~900% ROI
+      │
+      ▼
+ REVENUE ANALYSIS
+      │
+      ▼
+ RETENTION RISK
+      │
+      ▼
+ ACTION STRATEGY
 ```
 
-### BATCH SPECS
+**Highlights**
+- 94,398 customers analyzed across R$15.6M in revenue
+- Cohort retention, LTV decile concentration, and RFM segmentation
+- Identified a 23,082-customer at-risk segment (39.6% of revenue)
+- Modeled a reactivation campaign projecting ~900% ROI
 
-* 👥 **94,398 customers**
-* 💰 **R$15.6M revenue**
-* 🚨 **23,082 customers** identified as at-risk
-* 📉 At-risk segment = **39.6% of revenue**
-* 🎯 Reactivation strategy
-* 📈 Projected approximately **900% ROI**
+**Stack:** SQL · Python · Streamlit
 
-**INGREDIENTS:**
-`SQL` `Python` `Streamlit`
-
-### [REVIEW THE LEDGER →](https://olist-revenue-retention.streamlit.app/)
+[View Analysis →](https://github.com/utkarshizm/olist-revenue-retention)
 
 ---
 
-## BATCH #004 — 🍽️ THE TERRITORY MAP (ZOMATO)
+### 🍽️ Zomato Restaurant Market Analysis
+**Python · Power BI · DAX**
 
-### MAPPING THE DISTRIBUTION NETWORK
+Cleaned and analyzed Bangalore restaurant data to identify cloud-kitchen market opportunities.
 
-### `PYTHON` `POWER BI` `DAX`
-
-```text
-COOK STATUS: ████████████████████ 99.1% PURE
-
-RECORDS ..................... 51,717+
-DISTRIBUTION ................. POWER BI
-ANALYSIS ...................... MARKET SEGMENTS
-SURVEILLANCE .................. GEOGRAPHIC HEAT MAPS
 ```
-
-Cleaned and analyzed **51,717+ Bangalore restaurant records** — a full territory sweep to map out high-opportunity turf before anyone else got there.
-
-```text
 51,717+ RECORDS
-       │
-       ▼
+      │
+      ▼
  DATA CLEANING
-       │
-       ▼
-FEATURE ENGINEERING
-       │
-       ▼
-   DAX MODEL
-       │
-       ▼
-POWER BI DASHBOARD
-       │
-       ▼
-MARKET INTELLIGENCE
+      │
+      ▼
+ FEATURE ENGINEERING
+      │
+      ▼
+ DAX MODEL
+      │
+      ▼
+ POWER BI DASHBOARD
+      │
+      ▼
+ MARKET INTELLIGENCE
 ```
 
-### BATCH SPECS
+**Highlights**
+- 51,717+ records cleaned and processed with Pandas
+- Interactive Power BI dashboard with custom DAX measures and cross-chart filtering
+- Geographic heat maps identified a high-opportunity segment (₹463 avg cost, 3.7★) in the BTM Layout/HSR corridor
+- Delivered a data-backed cloud-kitchen entry strategy with cuisine gap analysis
 
-* 🧹 **51,717+ records** cleaned
-* 📊 Interactive Power BI dashboard
-* 🧮 Custom DAX measures
-* 🗺️ Geographic heat maps
-* 🔄 Cross-chart filtering
-* 🎯 High-opportunity market segments
+**Stack:** Python · Pandas · Power BI · DAX
 
-**INGREDIENTS:**
-`Python` `Pandas` `Power BI` `DAX`
-
-### [SCOUT THE TERRITORY →](https://utkrsh.lovable.app/projects/zomato)
+[Explore Dashboard →](https://utkrsh.lovable.app/projects/zomato)
 
 ---
 
-# 📜 THE EVIDENCE LOCKER // CERTIFICATIONS
+## Salesforce Agentforce — Enterprise AI Platform
 
-* 🧠 **Google AI Professional Certificate** — Google · Coursera
-* ☁️ **Azure AI Essentials Professional Certificate** — Microsoft · LinkedIn
-* 🗄️ **SQL (Advanced) Skill Certification** — HackerRank
-* 🤖 **GenAI 360: Generative AI Fundamentals** — Activeloop
-* 🐙 **GitHub Professional Certificate** — GitHub
-* 📊 **Career Essentials in Data Analysis** — Microsoft · LinkedIn
-* 🏦 **Quantitative Research Job Simulation** — JPMorgan Chase · Forage
-* 🤖 **GenAI Powered Data Analytics Simulation** — Tata Group · Forage
-* 📈 **Data Analytics Job Simulation** — Deloitte Australia · Forage
+Extending agent-building skills beyond my own stack to Salesforce's enterprise AI platform.
 
----
+**🏆 Agentblazer Champion & Innovator (2026)** · 84 badges · 36,575+ points
 
-# ⚗️ THE LAB DIAGNOSTICS // CURRENT STATUS
+**Superbadges completed:**
+- **Apex for Agentforce** — implemented custom Apex agent actions
+- **Prompt Builder Templates** — built AI-grounding prompt templates for agent workflows
+- **Data Stream Fundamentals** — connected and streamed Salesforce data into Data 360
+- **Apex Callouts** — developed Apex REST/SOAP callouts to external systems
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│                     PURITY CHECK                              │
-│                                                              │
-│  [✓] DATA SCIENCE                                            │
-│  [✓] MACHINE LEARNING                                        │
-│  [✓] GENERATIVE AI                                           │
-│  [✓] RAG APPLICATIONS                                        │
-│  [✓] DATA ENGINEERING                                        │
-│  [✓] PYSPARK                                                 │
-│  [✓] AZURE DATABRICKS                                        │
-│  [✓] DELTA LAKE                                              │
-│  [✓] BUSINESS INTELLIGENCE                                   │
-│                                                              │
-│  [>] AI AGENTS                                               │
-│  [>] ADVANCED RAG                                            │
-│  [>] LLM APPLICATIONS                                        │
-│  [>] PRODUCTION AI                                           │
-│  [>] SCALABLE DATA SYSTEMS                                   │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+[View full Trailhead profile →](https://www.salesforce.com/trailblazer/utcarssh)
 
 ---
 
-<div align="center">
+## Certifications
 
-<a href="https://utkarshizm.github.io/Portfolio/">
-<img src="https://img.shields.io/badge/COOK_UP-0B0B0B?style=for-the-badge&logo=vercel&logoColor=39FF14&labelColor=0B0B0B">
-</a>
+- 🧠 Google AI Professional Certificate — Google · Coursera
+- ☁️ Azure AI Essentials Professional Certificate — Microsoft · LinkedIn
+- 🗄️ SQL (Advanced) Skill Certification — HackerRank
+- 🤖 GenAI 360: Generative AI Fundamentals — Activeloop
+- 🐙 GitHub Professional Certificate — GitHub
+- 📊 Career Essentials in Data Analysis — Microsoft · LinkedIn
+- 🏦 Quantitative Research Job Simulation — JPMorgan Chase · Forage
+- 🤖 GenAI-Powered Data Analytics Simulation — Tata Group · Forage
+- 📈 Data Analytics Job Simulation — Deloitte Australia · Forage
 
-<br><br>
+---
 
-<a href="mailto:pandeyutkarsh060@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B0B0B?style=for-the-badge&logo=gmail&logoColor=39FF14&labelColor=0B0B0B">
-</a>
-<a href="https://www.linkedin.com/in/pandeyutkarrsh/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=0B0B0B">
-</a>
-<a href="https://github.com/utkarshizm">
-<img src="https://img.shields.io/badge/GITHUB-0B0B0B?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0B0B0B">
-</a>
+## Currently
 
-<br><br>
+- ✅ Data Science · Machine Learning · Generative AI · RAG Applications
+- ✅ Data Engineering · PySpark · Azure Databricks · Delta Lake
+- ✅ Business Intelligence · Salesforce Agentforce
+- 🔄 Deepening: AI Agents · Advanced RAG · Production LLM Applications · Scalable Data Systems
 
-*LOS POLLOS // UTKARSH PANDEY // SAY MY NAME*
+---
 
-</div>
+📫 Reach me at **pandeyutkarsh060@gmail.com** — let's build something.
