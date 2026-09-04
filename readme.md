@@ -1,223 +1,237 @@
+<div align="center">
+
 # Utkarsh Pandey
-**AI Engineer & Data Scientist** — building production AI systems and the data infrastructure underneath them
 
-Final-year Electronics & Communication Engineering student specializing in GenAI/LLM engineering, backed by hands-on data engineering and analytics work. I don't just prototype with LLMs — I deploy, evaluate, and scale them.
+### AI Engineer & Data Scientist — building production AI systems and the data infrastructure underneath them
 
-🎓 B.Tech, Electronics & Communication Engineering — JSS Academy of Technical Education, Noida · 2023–2027
-🧠 Core: Generative AI · Data Engineering · Data Science · Business Intelligence
-🌱 Currently building: AI agents, advanced RAG systems, and production LLM applications
-🎯 Seeking: Data Science, AI, GenAI, or Data Engineering internships
-⚡ Leading a 100+ member technical community at OdNest, JSS Academy
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E86AB&center=true&vCenter=true&width=600&lines=Building+production+RAG+systems...;Deploying+AI+agents+on+Salesforce+Agentforce...;Scaling+ETL+pipelines+on+Databricks...;Final-Year+ECE+%40+JSS+Academy)](https://git.io/typing-svg)
 
-📍 India · 🌐 [Portfolio](https://utkarshizm.github.io/Portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/utkarsh-pandey-076286298) · 🏆 [Salesforce Trailblazer Profile](https://www.salesforce.com/trailblazer/utcarssh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-utkarshizm.github.io-2E86AB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://utkarshizm.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-pandey-076286298)
+[![Salesforce Trailblazer](https://img.shields.io/badge/Trailblazer-Innovator%202026-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/utcarssh)
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pandeyutkarsh060@gmail.com)
+
+</div>
 
 ---
 
-## Skills
+## About
+
+Final-year Electronics & Communication Engineering student specializing in **GenAI/LLM engineering**, backed by hands-on **data engineering** and **analytics** work. I don't just prototype with LLMs — I deploy, evaluate, and scale them.
+
+```yaml
+education:    "B.Tech, ECE — JSS Academy of Technical Education, Noida (2023–2027)"
+focus:        ["Generative AI", "Data Engineering", "Data Science", "Business Intelligence"]
+building_now: ["AI agents", "Advanced RAG systems", "Production LLM applications"]
+seeking:      "Data Science / AI / GenAI / Data Engineering internships"
+leading:      "100+ member technical community @ OdNest, JSS Academy"
+location:     "India"
+```
+
+---
+
+## Tech Stack
+
+<div align="center">
 
 **AI & Machine Learning**
-Python · Scikit-learn · Pandas · NumPy
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
 **Generative AI**
-LangChain · RAG · Vector Databases (Pinecone) · AI Agents · Prompt Engineering · Google Gemini API · OpenAI API
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
 
 **Data Engineering**
-PySpark · Spark SQL · Databricks · Delta Lake · SQL · Azure
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**Deployment & Ops**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **BI & Analytics**
-Power BI · Tableau · DAX · Streamlit · Plotly · Statistics · EDA
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**Enterprise AI Platforms**
-Salesforce Agentforce · Apex · Prompt Builder · Data 360
+**Enterprise AI Platform**
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+![Agentforce](https://img.shields.io/badge/Agentforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+
+</div>
 
 ---
 
 ## Featured Projects
 
-### 🚕 NYC Taxi ETL Pipeline
-**PySpark · Databricks · Delta Lake · Azure**
+<details open>
+<summary><b>🧠 DocSoft — Multi-Tenant RAG API</b></summary>
+<br>
 
-A scalable Bronze → Silver → Gold ETL pipeline processing real-world NYC TLC taxi trip data on Azure Databricks.
-
-```
-NYC TLC DATA
-     │
-     ▼
-┌─────────────┐
-│   BRONZE    │  Raw data
-└──────┬──────┘
-       ▼
-┌─────────────┐
-│   SILVER    │  Cleaned + validated
-└──────┬──────┘
-       ▼
-┌─────────────┐
-│    GOLD     │  Analytics-ready
-└──────┬──────┘
-       ▼
- ANALYTICS-READY DATA
-```
-
-**Highlights**
-- 3.5M+ records/month processed
-- Bronze → Silver → Gold architecture with a scheduled, dependency-linked Databricks Workflow (ETL → validation → failure alert)
-- Caught and fixed a live data-quality bug: a corrupted $863K fare on a 1.6-mile trip was skewing revenue aggregates ~5×; added an explicit validation filter to catch it going forward
-- `percentile_approx` used for sub-linear-cost duration metrics at scale
-- Verified deterministic output across 3 consecutive runs on 2.8M+ rows
-- Zero-maintenance, self-updating date logic
-- Redeployed on Azure Databricks as managed Delta Lake tables under Unity Catalog
-
-**Stack:** PySpark · Python · Databricks · Delta Lake · Unity Catalog
-
-[View Blueprints →](https://github.com/utkarshizm/nyc-taxi-etl-pipeline)
-
----
-
-### 🧠 DocSoft — Multi-Tenant RAG API
-**RAG · LangChain · FastAPI · Pinecone**
-
-A production-grade Retrieval-Augmented Generation system for natural-language Q&A across enterprise documents — every answer traced back to its source.
+**Production-grade RAG microservice with citation-verified answers.**
 
 ```
- DOCUMENTS
-     │
-     ▼
- SEMANTIC CHUNKING
-     │
-     ▼
- VECTOR SEARCH
-     │
-     ▼
- CROSS-ENCODER RERANKING
-     │
-     ▼
-    LLM
-     │
-     ▼
- CITATION-VERIFIED ANSWER
+DOCUMENTS → SEMANTIC CHUNKING → VECTOR SEARCH → CROSS-ENCODER RERANKING → LLM → CITATION-VERIFIED ANSWER
 ```
 
-**Highlights**
-- Multi-tenant data isolation enforced via namespace-scoped API keys
-- Async threadpool offloading, zero-touch CI/CD via GitHub Actions (→ Render)
-- Load-tested under concurrent traffic: 1.48s p50 / 2.16s p95 latency; identified an unhandled 429→500 rate-limit failure at 5 concurrent users
-- Deterministic evaluation harness: RAG-grounded responses resolved 6/6 facts the base LLM couldn't answer alone (0/6), correctly declining when context was insufficient
+| Metric | Result |
+|---|---|
+| Latency (p50 / p95) | 1.48s / 2.16s under concurrent load |
+| Grounding accuracy | 6/6 facts resolved (vs. 0/6 base LLM) |
+| Tenant isolation | Namespace-scoped API keys |
+| CI/CD | GitHub Actions → Render, zero-touch |
+| Bug caught | Unhandled 429→500 rate-limit failure at 5 concurrent users |
 
-**Stack:** FastAPI · Docker · LangChain · Pinecone · Gemini API · GitHub Actions
+**Stack:** `FastAPI` `Docker` `LangChain` `Pinecone` `Gemini API` `GitHub Actions`
 
-[Live Demo →](https://docsoft-tueu.onrender.com/docs) · [Source →](https://github.com/utkarshizm/DocSoft)
+[**Live Demo →**](https://docsoft-tueu.onrender.com/docs) &nbsp;|&nbsp; [**Source →**](https://github.com/utkarshizm/DocSoft)
 
----
+</details>
 
-### 💰 Olist — Revenue & Retention Analysis
-**SQL · Streamlit**
+<details>
+<summary><b>🚕 NYC Taxi ETL Pipeline</b></summary>
+<br>
 
-An end-to-end analytics system investigating customer behavior, revenue concentration, and retention risk.
-
-```
-94,398 CUSTOMERS
-      │
-      ▼
-     SQL
-      │
-      ▼
- SEGMENTATION
-      │
-      ▼
- REVENUE ANALYSIS
-      │
-      ▼
- RETENTION RISK
-      │
-      ▼
- ACTION STRATEGY
-```
-
-**Highlights**
-- 94,398 customers analyzed across R$15.6M in revenue
-- Cohort retention, LTV decile concentration, and RFM segmentation
-- Identified a 23,082-customer at-risk segment (39.6% of revenue)
-- Modeled a reactivation campaign projecting ~900% ROI
-
-**Stack:** SQL · Python · Streamlit
-
-[View Analysis →](https://github.com/utkarshizm/olist-revenue-retention)
-
----
-
-### 🍽️ Zomato Restaurant Market Analysis
-**Python · Power BI · DAX**
-
-Cleaned and analyzed Bangalore restaurant data to identify cloud-kitchen market opportunities.
+**Bronze → Silver → Gold pipeline on Azure Databricks, 3.5M+ records/month.**
 
 ```
-51,717+ RECORDS
-      │
-      ▼
- DATA CLEANING
-      │
-      ▼
- FEATURE ENGINEERING
-      │
-      ▼
- DAX MODEL
-      │
-      ▼
- POWER BI DASHBOARD
-      │
-      ▼
- MARKET INTELLIGENCE
+NYC TLC DATA → BRONZE (raw) → SILVER (cleaned/validated) → GOLD (analytics-ready)
 ```
 
-**Highlights**
-- 51,717+ records cleaned and processed with Pandas
-- Interactive Power BI dashboard with custom DAX measures and cross-chart filtering
-- Geographic heat maps identified a high-opportunity segment (₹463 avg cost, 3.7★) in the BTM Layout/HSR corridor
-- Delivered a data-backed cloud-kitchen entry strategy with cuisine gap analysis
+| Metric | Result |
+|---|---|
+| Volume | 3.5M+ records/month |
+| Anomaly caught | $863K fare on a 1.6-mile trip — skewed revenue ~5× before a validation filter caught it |
+| Determinism | Verified identical output across 3 runs on 2.8M+ rows |
+| Orchestration | Scheduled Databricks Workflow (ETL → validation → failure alert) |
+| Scale optimization | `percentile_approx` for sub-linear-cost duration metrics |
 
-**Stack:** Python · Pandas · Power BI · DAX
+**Stack:** `PySpark` `Python` `Databricks` `Delta Lake` `Unity Catalog`
 
-[Explore Dashboard →](https://utkrsh.lovable.app/projects/zomato)
+[**Source →**](https://github.com/utkarshizm/nyc-taxi-etl-pipeline)
+
+</details>
+
+<details>
+<summary><b>💰 Olist — Revenue & Retention Analysis</b></summary>
+<br>
+
+**SQL-to-Streamlit pipeline surfacing a 900% ROI retention play.**
+
+```
+94,398 CUSTOMERS → SQL → SEGMENTATION → REVENUE ANALYSIS → RETENTION RISK → ACTION STRATEGY
+```
+
+| Metric | Result |
+|---|---|
+| Customers analyzed | 94,398 |
+| Revenue tracked | R$15.6M |
+| At-risk segment | 23,082 customers (39.6% of revenue) |
+| Projected ROI | ~900% from proposed reactivation campaign |
+
+**Stack:** `SQL` `Python` `Streamlit`
+
+[**Source →**](https://github.com/utkarshizm/olist-revenue-retention)
+
+</details>
+
+<details>
+<summary><b>🍽️ Zomato Restaurant Market Analysis</b></summary>
+<br>
+
+**Power BI dashboard identifying a high-opportunity cloud-kitchen segment.**
+
+```
+51,717+ RECORDS → CLEANING → FEATURE ENGINEERING → DAX MODEL → DASHBOARD → MARKET INTELLIGENCE
+```
+
+| Metric | Result |
+|---|---|
+| Records cleaned | 51,717+ Bangalore restaurants |
+| Opportunity found | ₹463 avg cost, 3.7★ segment in BTM Layout/HSR corridor |
+| Deliverable | Data-backed cloud-kitchen entry strategy with cuisine gap analysis |
+
+**Stack:** `Python` `Pandas` `Power BI` `DAX`
+
+[**Live Dashboard →**](https://utkrsh.lovable.app/projects/zomato)
+
+</details>
 
 ---
 
 ## Salesforce Agentforce — Enterprise AI Platform
 
+<div align="center">
+
+![Agentblazer](https://img.shields.io/badge/Agentblazer-Champion%20%26%20Innovator%202026-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Badges](https://img.shields.io/badge/Badges-84-1798c1?style=flat-square)
+![Points](https://img.shields.io/badge/Points-36%2C575%2B-1798c1?style=flat-square)
+![Superbadges](https://img.shields.io/badge/Superbadges-4-1798c1?style=flat-square)
+
+</div>
+
 Extending agent-building skills beyond my own stack to Salesforce's enterprise AI platform.
 
-**🏆 Agentblazer Champion & Innovator (2026)** · 84 badges · 36,575+ points
+| Superbadge | Skill Demonstrated |
+|---|---|
+| **Apex for Agentforce** | Custom Apex agent actions |
+| **Prompt Builder Templates** | AI-grounding prompt templates for agent workflows |
+| **Data Stream Fundamentals** | Streaming Salesforce data into Data 360 |
+| **Apex Callouts** | REST/SOAP callouts to external systems |
 
-**Superbadges completed:**
-- **Apex for Agentforce** — implemented custom Apex agent actions
-- **Prompt Builder Templates** — built AI-grounding prompt templates for agent workflows
-- **Data Stream Fundamentals** — connected and streamed Salesforce data into Data 360
-- **Apex Callouts** — developed Apex REST/SOAP callouts to external systems
-
-[View full Trailhead profile →](https://www.salesforce.com/trailblazer/utcarssh)
+[**View full Trailhead profile →**](https://www.salesforce.com/trailblazer/utcarssh)
 
 ---
 
 ## Certifications
 
-- 🧠 Google AI Professional Certificate — Google · Coursera
-- ☁️ Azure AI Essentials Professional Certificate — Microsoft · LinkedIn
-- 🗄️ SQL (Advanced) Skill Certification — HackerRank
-- 🤖 GenAI 360: Generative AI Fundamentals — Activeloop
-- 🐙 GitHub Professional Certificate — GitHub
-- 📊 Career Essentials in Data Analysis — Microsoft · LinkedIn
-- 🏦 Quantitative Research Job Simulation — JPMorgan Chase · Forage
-- 🤖 GenAI-Powered Data Analytics Simulation — Tata Group · Forage
-- 📈 Data Analytics Job Simulation — Deloitte Australia · Forage
+<div align="center">
+
+![Google](https://img.shields.io/badge/Google-AI_Professional_Certificate-4285F4?style=flat-square&logo=google&logoColor=white)
+![Microsoft](https://img.shields.io/badge/Microsoft-Azure_AI_Essentials-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![HackerRank](https://img.shields.io/badge/HackerRank-SQL_Advanced-2EC866?style=flat-square&logo=hackerrank&logoColor=white)
+![Activeloop](https://img.shields.io/badge/Activeloop-GenAI_360-6A0DAD?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-Professional_Certificate-181717?style=flat-square&logo=github&logoColor=white)
+![JPMorgan](https://img.shields.io/badge/JPMorgan_Chase-Quant_Research_Sim-000000?style=flat-square)
+![Tata](https://img.shields.io/badge/Tata_Group-GenAI_Data_Analytics_Sim-1E4B8C?style=flat-square)
+![Deloitte](https://img.shields.io/badge/Deloitte_Australia-Data_Analytics_Sim-86BC25?style=flat-square)
+
+</div>
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=utkarshizm&show_icons=true&theme=default&hide_border=true&count_private=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshizm&layout=compact&hide_border=true&theme=default" width="48%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=utkarshizm&hide_border=true&theme=default" width="60%" />
+
+</div>
 
 ---
 
 ## Currently
 
-- ✅ Data Science · Machine Learning · Generative AI · RAG Applications
-- ✅ Data Engineering · PySpark · Azure Databricks · Delta Lake
-- ✅ Business Intelligence · Salesforce Agentforce
-- 🔄 Deepening: AI Agents · Advanced RAG · Production LLM Applications · Scalable Data Systems
+```diff
++ Data Science · Machine Learning · Generative AI · RAG Applications
++ Data Engineering · PySpark · Azure Databricks · Delta Lake
++ Business Intelligence · Salesforce Agentforce
+! Deepening: AI Agents · Advanced RAG · Production LLM Applications · Scalable Data Systems
+```
 
----
+<div align="center">
 
-📫 Reach me at **pandeyutkarsh060@gmail.com** — let's build something.
+📫 **pandeyutkarsh060@gmail.com** — let's build something.
+
+</div>
